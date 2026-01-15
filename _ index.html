@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="_ style.css">
+     <script src="_ script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>🎬 Movie Explorer</h1>
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Enter movie name...">
+        <button onclick="searchMovie()">Search</button>
+        
+    </div>
+
+    <div class="filters">
+        <select id="sortOption" onchange="sortMovies()">
+            <option value="">Sort By</option>
+            <option value="year">Release Year</option>
+            <option value="rating">IMDb Rating</option>
+        </select>
+    </div>
+</header>
+
+<main>
+    <div id="movieContainer" class="movie-grid"></div>
+    <p id="errorMessage"></p>
+</main>
+
+<script src="_ script.js"></script>
+</body>
+</html>

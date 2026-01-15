@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #111;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.search-box {
+    margin-top: 15px;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 250px;
+}
+
+.search-box button {
+    padding: 10px 15px;
+    cursor: pointer;
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+}
+
+.filters {
+    margin-top: 15px;
+}
+
+.filters select {
+    padding: 8px;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.movie-card {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.movie-card h3 {
+    margin: 10px 0;
+}
+
+.movie-card p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+#errorMessage {
+    text-align: center;
+    color: red;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .search-box input {
+        width: 180px;
+    }
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20221201/pngtree-film-strip-background-with-focus-lights-image_1485948.jpg"); /* your image */
+    background-size: cover;          /* fit screen */
+    background-position: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.container {
+    background: rgba(0, 0, 0, 0.6);  /* dark overlay */
+    color: white;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
